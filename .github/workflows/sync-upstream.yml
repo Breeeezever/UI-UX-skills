@@ -2,7 +2,7 @@ name: Sync upstream (anchored)
 
 on:
   schedule:
-    - cron: "58 15 * * *"
+    - cron: "58 15 * * 3"
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
       UPSTREAM: "nextlevelbuilder/ui-ux-pro-max-skill"
       UPSTREAM_BRANCH: "main"
       FORK_BRANCH: "main"
-      BIWEEKLY: "false"
+      BIWEEKLY: "true"
       SNAPSHOT_BASE: ""
     steps:
       - name: Sync and verify the default branch
